@@ -1,0 +1,14 @@
+# Local planning and source documents
+assets (2).zip
+requirements*.docx
+requirements*-extracted.txt
+output/
+
+# Local tooling and generated files
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+NUL

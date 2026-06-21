@@ -1,0 +1,12 @@
+.git/
+.github/
+.gitignore
+.wrangler/
+README.md
+docs/
+tests/
+output/
+assets (2).zip
+requirements*.docx
+requirements*-extracted.txt
+[N]UL

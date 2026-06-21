@@ -1,0 +1,11 @@
+{
+  "name": "岁月留声",
+  "short_name": "岁月留声",
+  "description": "银发家庭回忆共创 Web 产品，本地保存照片、声音、故事和家庭回应。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3eb",
+  "theme_color": "#5f7468",
+  "icons": []
+}

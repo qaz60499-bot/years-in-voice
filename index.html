@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#5f7468">
+    <meta name="description" content="岁月留声：银发家庭回忆共创 Web 产品，本地保存照片、声音、故事和家庭回应。">
+    <title>岁月留声</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235f7468'/%3E%3Cpath d='M18 18h23a8 8 0 0 1 8 8v24H26a8 8 0 0 0-8-8Z' fill='%23fffdf8'/%3E%3Cpath d='M18 18v24M26 27h15M26 35h15' stroke='%235f7468' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="assets/css/app.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#app">跳到主要内容</a>
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.8 12 3l9 7.8v9.7a.8.8 0 0 1-.8.8h-5.5v-6.2H9.3v6.2H3.8a.8.8 0 0 1-.8-.8Z"/></symbol>
+      <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 14.5a4 4 0 0 0 4-4V7a4 4 0 1 0-8 0v3.5a4 4 0 0 0 4 4Z"/><path d="M5 10.5a7 7 0 0 0 14 0M12 17.5v3.3M8.5 20.8h7"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><path d="M4 5.5h16v13H4z"/><path d="m5.5 17 4.2-4.2 3.1 3.1 2-2 3.7 3.1"/><circle cx="15.8" cy="9" r="1.5"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5h10a4 4 0 0 1 4 4v11H9a4 4 0 0 0-4-4Z"/><path d="M5 4.5v11M9 8h6M9 11h6"/></symbol>
+      <symbol id="i-family" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3.5 20a4.5 4.5 0 0 1 9 0M13.5 20a3.5 3.5 0 0 1 7 0"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5Z"/></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4h12l2 2v14H5Z"/><path d="M8 4v6h8V4M8 20v-6h8v6"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1a7 7 0 0 0-1.8-1L14.4 3h-4.8L9.2 6a7 7 0 0 0-1.8 1L5 6l-2 3.4L5 11a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1a7 7 0 0 0 1.8 1l.4 3h4.8l.4-3a7 7 0 0 0 1.8-1l2.4 1 2-3.4-2-1.5q.1-.5.1-1Z"/></symbol>
+      <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v11M8 7l4-4 4 4M5 13v7h14v-7"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M7 7l1 14h8l1-14"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4Z"/><path d="M12 8v5M12 17h.01"/></symbol>
+    </svg>
+
+    <header class="app-header">
+      <div class="header-inner">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><use href="#i-book"></use></svg>
+        </span>
+        <div class="brand-copy">
+          <p class="eyebrow">本地保存 · 可导出 · 不伪装云同步</p>
+          <h1>岁月留声</h1>
+        </div>
+      </div>
+    </header>
+
+    <nav class="bottom-nav" aria-label="主要导航">
+      <button type="button" data-route="today" class="nav-item is-active">
+        <svg><use href="#i-home"></use></svg><span>今天</span>
+      </button>
+      <button type="button" data-route="library" class="nav-item">
+        <svg><use href="#i-book"></use></svg><span>回忆</span>
+      </button>
+      <button type="button" data-route="family" class="nav-item">
+        <svg><use href="#i-family"></use></svg><span>家庭</span>
+      </button>
+      <button type="button" data-route="settings" class="nav-item">
+        <svg><use href="#i-settings"></use></svg><span>我的</span>
+      </button>
+    </nav>
+
+    <main id="app" class="app-shell" tabindex="-1" aria-live="polite">
+      <section class="loading-state" aria-label="正在加载">
+        <div class="soft-loader"></div>
+        <p>正在打开本地回忆库……</p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="dialog-root"></div>
+
+    <script type="module" src="assets/js/app.js"></script>
+  </body>
+</html>
